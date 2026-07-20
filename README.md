@@ -1,4 +1,4 @@
-# Dice Rolling Counter
+# Dice Counter
 
 A beginner Python project that simulates rolling a six-sided die multiple times and displays how often each outcome appears, along with its percentage.
 
