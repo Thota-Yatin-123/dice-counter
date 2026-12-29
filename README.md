@@ -1,34 +1,39 @@
 # Dice Counter
 
-A beginner Python project that simulates rolling a six-sided die multiple times and displays how often each outcome appears, along with its percentage.
+A command-line Python program that simulates rolling a six-sided die and reports how often each face appears.
 
-## About
+## How It Works
 
-This project was built while learning Python to practice loops, lists, random number generation, and basic data analysis. The program simulates rolling a six-sided die any number of times, counts how many times each face appears, and calculates the percentage occurrence of every result.
+1. Enter the number of rolls to simulate.
+2. The program generates a random result from 1 to 6 for each roll.
+3. It counts the occurrences of each face and calculates its percentage of the total rolls.
 
-## Features
-
-- Simulates any number of dice rolls
-- Generates random results using Python's `random` module
-- Counts the frequency of each dice face (1–6)
-- Calculates the percentage occurrence of every outcome
-- Simple command-line interface
-
-## Tech Used
+## Requirements
 
 - Python 3
 
-## What I Learned
+## Run
 
-Through this project I practiced:
+```bash
+git clone https://github.com/Thota-Yatin-123/dice-counter.git
+cd dice-counter
+python3 DiceCounter.py
+```
 
-- Using the `random` module
-- Working with lists and the `append()` method
-- Using `for` loops
-- Counting list elements with `list.count()`
-- Performing percentage calculations
-- Formatting output using f-strings
-- Building simple statistical summaries
+Enter a positive integer when prompted.
+
+## Concepts Practised
+
+- Random number generation with `random.randint()`
+- Lists and `append()`
+- `for` loops and `list.count()`
+- Percentage calculations and formatted output
+
+## Current Limitations
+
+- The program expects a positive integer. Non-numeric input raises an error.
+- A roll count of zero is not handled and causes a division-by-zero error.
+- Results are simulated; they are not physical dice rolls.
 
 ## Author
 
